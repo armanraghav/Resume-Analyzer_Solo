@@ -162,3 +162,6 @@ OPENAI_API_KEY=your_openai_api_key_here
 ## 📄 License
 
 This project is licensed under the MIT License.
+
+## 📄 Contact me via LinkedIN
+www.linkedin.com/in/armanraghavwork
